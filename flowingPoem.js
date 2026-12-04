@@ -38,7 +38,7 @@ let rising = true;
 
 //the actual text of the poem, and splitting it into the requisite pieces for animating
 let water = " to change is to breathe is to live is to move is to flow is";
-let saltWater = "The moon moves the tides. An element it has never met bows at its behest. The water cycle sounds so simple on the page, a perfect carousel into the sky, water goes up then comes down again. Water changes rock, cuts through it. Slowly it moves too, as surely as anything it changes in a cycle so vast we cannot see it with our eyes. You and I are the water cycle. Water flows in caves the light of our eyes has never touched. The water comes into our body and the water carries out of our body the poisons we cannot keep. Rain clouds just waiting to sink into the ground. And yet it is there shifting the ground beneath our feet. Water pours from our eyes. River is not an object it is an action.";
+let saltWater = "The moon moves the tides; commanding an element it has never met. The water cycle sounds so simple on the page, a perfect carousel into the sky, water goes up then comes down again. Water changes rock, cuts through it. Slowly it moves too, as surely as anything it changes in a cycle so vast we cannot see it with our eyes. You and I are the water cycle. Water flows in caves the light of our eyes has never touched. The water comes into our body and the water carries out of our body the poisons we cannot keep. Rain clouds just waiting to sink into the ground. And yet it is there shifting the stone beneath our feet. Water pours from our eyes. River is not an object it is an action.";
 let river = [];
 for (let i=0; i < water.length; i = i + 1){
   river.push(water.slice(i,i+1));

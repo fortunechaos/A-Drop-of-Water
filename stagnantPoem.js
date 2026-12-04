@@ -3,12 +3,12 @@ new p5();
 let canvasWidth = windowWidth;
 let canvasHeight = windowHeight - (windowHeight * 0.1);
 
-let entryway = "Trapped in my house, pinned on all sides by disease, I steal into the woodlands behind my yard to explore. Early spring before the greenery has come to life, wrapped in a thick layer of snow gear, the wall of brambles is safe to cross.";
+let entryway = "Trapped in my house, pinned on all sides by disease, I steal into the woodlands behind my yard to explore. Early spring before the greenery has come to life, I'm wrapped in a thick layer of snow gear, the wall of brambles is safe to cross.";
 let enter = "--> Cross";
-let pool = "Into the wetland, yet untouched. Deer stare nervously at me across the pools, searching for what’s left to eat before the world blooms. The only flash of color stray construction ties.";
-let stay = "--> Stay?"
-let moveOn = "--> Progress?"
-let natural = "Soon this will be full of life\nMosquitoes and frogs, birds\nA million calls filling\nThe air a symphony";
+let pool = "Into the wetland, yet untouched. Deer, ready to bolt, stare at me across the pools, searching for what’s left to eat before the world blooms. The only flash of color stray construction ties.";
+let stay = "--> Stay"
+let moveOn = "--> Progress"
+let natural = "Soon this will be full of life\nA million calls filling\nThe air a symphony\nMosquitoes and frogs, birds";
 let artificial = "Soon this will be dead concrete\nA parking lot for new apartments\nNever enough to hold\nEveryone in this town";
 let end = "End."
 let sendOff = "Let alone the deer.";
