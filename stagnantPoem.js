@@ -16,12 +16,16 @@ let begin = "Begin Again?";
 
 let buttonMover;
 let buttonMover2;
+
 let buttonOneSpawn = false;
 let buttonTwoSpawn = false;
+let buttonThreeSpawn = false;
 
 let thePool;
 
 let progress = 0;
+
+let mosquitoButton;
 
 function firstButton() {
   if (progress < 2) {
@@ -30,6 +34,7 @@ function firstButton() {
     createCanvas(canvasWidth, canvasHeight);
     buttonOneSpawn = false;
     buttonTwoSpawn = false;
+    buttonThreeSpawn = false;
   }
   else if (progress == 2 || progress == 3 ) {
     progress = 4;
@@ -37,11 +42,13 @@ function firstButton() {
     createCanvas(canvasWidth, canvasHeight);
     buttonOneSpawn = false;
     buttonTwoSpawn = false;
+    buttonThreeSpawn = false;
   } else {
     removeElements();
     createCanvas(canvasWidth, canvasHeight);
     buttonOneSpawn = false;
     buttonTwoSpawn = false;
+    buttonThreeSpawn = false;
     progress = 0;
   }
 }
@@ -53,19 +60,26 @@ function secondButton() {
     createCanvas(canvasWidth, canvasHeight);
     buttonOneSpawn = false;
     buttonTwoSpawn = false;
+    buttonThreeSpawn = false;
   } else if (progress == 2 || progress == 3){
     progress = 4;
     removeElements();
     createCanvas(canvasWidth, canvasHeight);
     buttonOneSpawn = false;
     buttonTwoSpawn = false;
+    buttonThreeSpawn = false;
   } else {
     removeElements();
     createCanvas(canvasWidth, canvasHeight);
     buttonOneSpawn = false;
     buttonTwoSpawn = false;
+    buttonThreeSpawn = false;
     progress = 0;
   }
+}
+
+function thirdButton() {
+  window.open('mosquitos.html');
 }
 
 async function setup() {
@@ -113,8 +127,13 @@ function draw() {
       buttonMover2 = createButton(end);
       buttonTwoSpawn = true;
     }
+    if (buttonThreeSpawn == false){
+      mosquitoButton = createButton("Mosquitoes?");
+      buttonThreeSpawn = true;
+    }
     buttonMover.mouseClicked(firstButton);
     buttonMover2.mouseClicked(secondButton);
+    mosquitoButton.mouseClicked(thirdButton);
   }
   if (progress == 3){
     text(artificial, 0 + (canvasWidth*0.2), 0 + (canvasHeight*0.2), canvasWidth - (canvasWidth*0.5), canvasHeight - (canvasHeight*0.5));

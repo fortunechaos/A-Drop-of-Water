@@ -5,8 +5,8 @@
 new p5();
 
 //arguably unnesescary to create my own variables here but could be useful if I want to toggle fullscreen in the future
-let canvasWidth = windowWidth;
-let canvasHeight = windowHeight;
+let canvasWidth = windowWidth - windowWidth*0.2;
+let canvasHeight = windowHeight - windowHeight*0.1;
 
 //I'm calculating some things (like starting x position of the title) in terms of percentage of canvas space should I be doing that for these numbers as well?
 let fontHeight = 20;
@@ -135,7 +135,7 @@ function setup() {
   riverPath = generateRiverBed();
   frameRate(5);
   availableWidth = canvasWidth - (fluxSpace * 2) - (bufferSpace * 2) - riverEdge;
-  fillOcean();
+  //fillOcean();
 }
 
 function draw() {
@@ -157,7 +157,7 @@ function draw() {
   
   //text printed to the scene
   
-  for (let n = 0; n < oceanComplex.length; n = n + 1){
+  /*for (let n = 0; n < oceanComplex.length; n = n + 1){
     if(oceanComplex[n].yOfArray <= waterLevel){
       fill('#0a3d27');
     }
@@ -183,5 +183,5 @@ function draw() {
         rising = true;
       }
     }
-  }
+  }*/
 }

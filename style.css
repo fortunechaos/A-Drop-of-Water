@@ -5,3 +5,7 @@ html, body {
 canvas {
   display: block;
 }
+p {
+  margin-left: 20%;
+  margin-right: 20%;
+}

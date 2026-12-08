@@ -47,8 +47,12 @@ async function setup() {
     background(mapPNG);
     stagnant = new Pin((canvasWidth*0.4), (canvasHeight*0.8), 'stagnant.html', 'red');
     flowing = new Pin((canvasWidth*0.5), (canvasHeight*0.6), 'flowing.html', 'yellow');
+    waves = new Pin(canvasWidth*0.9, canvasHeight*0.8, 'waves.html', 'green');
+    trench = new Pin(canvasWidth*0.77, canvasHeight*0.77, 'mosquitos.html', 'red');
     stagnant.pinRender();
     flowing.pinRender();
+    waves.pinRender();
+    trench.pinRender();
     easel = document.getElementById("waterCycle");
 }
 
@@ -57,8 +61,11 @@ function draw() {
         easel.style.cursor = "pointer";
     } else if (stagnant.mouseTrack() == true){
         easel.style.cursor = "pointer";
-    }
-    else {
+    } else if (waves.mouseTrack() == true){
+        easel.style.cursor = "pointer";
+    } else if (trench.mouseTrack() == true){
+        easel.style.cursor = "pointer";
+    } else {
         easel.style.cursor = "auto";
     }
 }
@@ -66,10 +73,14 @@ function draw() {
 function mouseClicked() {
     if (flowing.mouseTrack() == true){
         window.open(flowing.link);
-        console.log("Click");
     }
     if (stagnant.mouseTrack() == true){
         window.open(stagnant.link);
-        console.log("Click");
+    }
+    if (waves.mouseTrack() == true){
+        window.open(waves.link);
+    }
+    if (trench.mouseTrack() == true){
+        window.open(trench.link);
     }
 }
